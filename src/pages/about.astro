@@ -1,0 +1,93 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import Hero from '~/components/widgets/Hero.astro';
+import Content from '~/components/widgets/Content.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+
+const metadata = {
+  title: 'About Dax Forge',
+};
+---
+
+<Layout metadata={metadata}>
+  <Hero
+    tagline="About Us"
+    title="Technology That Serves Humanity"
+    subtitle="Dax Forge exists to prove that profitable technology companies can be genuinely aligned with human flourishing."
+  />
+
+  <Content
+    id="about"
+    isReversed
+    isAfterContent={false}
+    items={[
+      {
+        title: 'Our Mission',
+        description:
+          'We build and host AI systems that amplify human capability without extracting value from human attention or data.',
+      },
+      {
+        title: 'Our Approach',
+        description:
+          'Every service we sell funds equivalent access for someone who cannot afford it. This is not charity - it is structural alignment.',
+      },
+      {
+        title: 'Our Values',
+        description:
+          'Data sovereignty. Transparent pricing. Professional integrity. No lock-in. Technology should empower, not dominate.',
+      },
+    ]}
+    image={{
+      src: '~/assets/images/about.png',
+      alt: 'Dax Forge Team',
+    }}
+  >
+    <Fragment slot="content">
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">Who We Are</h3>
+      <p>
+        Dax Forge is part of the DAX ecosystem - a network committed to preserving human agency and consciousness.
+      </p>
+    </Fragment>
+  </Content>
+
+  <Content
+    isAfterContent={true}
+    items={[
+      {
+        title: 'Managed Skippy Hosting',
+        description: 'Personal AI companions that grow with you.',
+      },
+      {
+        title: 'Maddie for Seniors',
+        description: 'Voice companions that listen, remember, and care.',
+      },
+      {
+        title: 'Consulting Services',
+        description: 'We help organizations build AI systems responsibly.',
+      },
+    ]}
+    image={{
+      src: '~/assets/images/services.png',
+      alt: 'Our Services',
+    }}
+  >
+    <Fragment slot="content">
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">What We Build</h3>
+    </Fragment>
+  </Content>
+
+  <CallToAction
+    actions={[
+      {
+        variant: 'primary',
+        text: 'Work With Us',
+        href: '/contact',
+      },
+    ]}
+  >
+    <Fragment slot="title">Let's Build Something Better</Fragment>
+    <Fragment slot="subtitle">
+      We're looking for partners who share our commitment to technology that serves humanity.
+    </Fragment>
+  </CallToAction>
+</Layout>

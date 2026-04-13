@@ -1,0 +1,35 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import Hero from '~/components/widgets/Hero.astro';
+import Contact from '~/components/widgets/Contact.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+
+const metadata = {
+  title: 'Contact Us',
+};
+---
+
+<Layout metadata={metadata}>
+  <Hero
+    tagline="Contact"
+    title="Let us Talk"
+    subtitle="We would love to hear from you. Tell us about your project, your challenges, and your vision."
+  />
+
+  <Contact />
+
+  <CallToAction
+    actions={[
+      {
+        variant: 'primary',
+        text: 'Schedule a Call',
+        href: '#',
+      },
+    ]}
+  >
+    <Fragment slot="title">Or Schedule a Call Directly</Fragment>
+    <Fragment slot="subtitle">
+      Prefer to chat? Book a discovery call to discuss your needs and explore how we can help.
+    </Fragment>
+  </CallToAction>
+</Layout>

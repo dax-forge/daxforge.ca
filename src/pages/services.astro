@@ -1,0 +1,167 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import Hero from '~/components/widgets/Hero.astro';
+import Content from '~/components/widgets/Content.astro';
+import Features from '~/components/widgets/Features.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+
+const metadata = {
+  title: 'Our Services',
+};
+---
+
+<Layout metadata={metadata}>
+  <Hero
+    tagline="Services"
+    title="What We Offer"
+    subtitle="Technology solutions built for real humans with real constraints."
+  />
+
+  <Content
+    isReversed={false}
+    items={[
+      {
+        title: 'Fully Managed',
+        description: 'We handle infrastructure, updates, security, and maintenance.',
+      },
+      {
+        title: 'Privacy First',
+        description: 'Your data stays yours. Encrypted, sovereign, never sold.',
+      },
+      {
+        title: 'Always Learning',
+        description: 'Your companion learns your context, remembers your patterns, grows with you.',
+      },
+    ]}
+    image={{
+      src: '~/assets/images/service-1.png',
+      alt: 'Skippy Hosting',
+    }}
+  >
+    <Fragment slot="content">
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">Managed Skippy Hosting</h3>
+      <p>
+        Skippy is a personal AI companion. It understands YOUR context, learns YOUR patterns, and helps you think more clearly.
+      </p>
+      <p class="mt-4">
+        We host it for you. You just use it. Infrastructure, updates, security - we handle all of it.
+      </p>
+    </Fragment>
+  </Content>
+
+  <Content
+    isReversed={true}
+    items={[
+      {
+        title: 'Consultation',
+        description: 'Strategy, architecture, and planning for your AI initiatives.',
+      },
+      {
+        title: 'Custom Development',
+        description: 'Bespoke systems built to your specifications.',
+      },
+      {
+        title: 'Integration',
+        description: 'Seamless connection with your existing tools and workflows.',
+      },
+    ]}
+    image={{
+      src: '~/assets/images/service-2.png',
+      alt: 'Consulting',
+    }}
+  >
+    <Fragment slot="content">
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">Consulting and Development</h3>
+      <p>
+        Whether you need AI strategy, custom development, or help integrating new systems, we work as an extension of your team.
+      </p>
+      <p class="mt-4">
+        From discovery to deployment, we guide you toward solutions that actually work.
+      </p>
+    </Fragment>
+  </Content>
+
+  <Content
+    isReversed={false}
+    items={[
+      {
+        title: 'Voice Interface',
+        description: 'Easy, natural conversation - no typing required.',
+      },
+      {
+        title: 'Senior-Focused Design',
+        description: 'Simple, clear, respectful. Built with seniors in mind.',
+      },
+      {
+        title: 'Community Impact',
+        description: '38 percent of revenue goes to food banks supporting vulnerable communities.',
+      },
+    ]}
+    image={{
+      src: '~/assets/images/service-3.png',
+      alt: 'Maddie',
+    }}
+  >
+    <Fragment slot="content">
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">Maddie - Companion for Seniors</h3>
+      <p>
+        An AI voice companion designed specifically for seniors. Maddie listens, remembers, and cares. No complex interfaces. Just natural conversation.
+      </p>
+      <p class="mt-4">
+        A portion of every subscription directly supports food banks and community services.
+      </p>
+    </Fragment>
+  </Content>
+
+  <Features
+    title="The Dax Forge Difference"
+    subtitle="Why choose Dax Forge?"
+    items={[
+      {
+        title: 'Social Enterprise Model',
+        description: 'Every paid service funds free access for someone who cannot afford it.',
+        icon: 'tabler:heart',
+      },
+      {
+        title: 'Data Sovereignty',
+        description: 'Your data is yours. No corporate surveillance, no exploitation.',
+        icon: 'tabler:shield-check',
+      },
+      {
+        title: 'Transparent Pricing',
+        description: 'No hidden fees, no dark patterns. You know exactly what you are paying for.',
+        icon: 'tabler:receipt-2',
+      },
+      {
+        title: 'Professional Support',
+        description: 'Real people, real expertise, genuinely invested in your success.',
+        icon: 'tabler:headset',
+      },
+      {
+        title: 'Long-term Partnership',
+        description: 'We succeed when you succeed. No churn, no upsell tricks.',
+        icon: 'tabler:link',
+      },
+      {
+        title: 'Continuous Innovation',
+        description: 'We build better products for everyone, not just those who can afford premium tiers.',
+        icon: 'tabler:bulb',
+      },
+    ]}
+  />
+
+  <CallToAction
+    actions={[
+      {
+        variant: 'primary',
+        text: 'Get Started',
+        href: '/contact',
+      },
+    ]}
+  >
+    <Fragment slot="title">Ready to Get Started?</Fragment>
+    <Fragment slot="subtitle">
+      Let us talk about which service is right for you and how we can help achieve your goals.
+    </Fragment>
+  </CallToAction>
+</Layout>

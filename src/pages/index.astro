@@ -1,0 +1,163 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import Hero from '~/components/widgets/Hero.astro';
+import Features from '~/components/widgets/Features.astro';
+import Steps from '~/components/widgets/Steps.astro';
+import FAQs from '~/components/widgets/FAQs.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+
+const metadata = {
+  title: 'Dax Forge - Technology Services That Serve Humanity',
+  ignoreTitleTemplate: true,
+};
+---
+
+<Layout metadata={metadata}>
+  <Hero
+    actions={[
+      {
+        variant: 'primary',
+        text: 'Get Started',
+        href: '/contact',
+        icon: 'tabler:arrow-right',
+      },
+      { text: 'Learn More', href: '#services' },
+    ]}
+    image={{ src: '~/assets/images/hero-image.png', alt: 'Dax Forge Services' }}
+  >
+    <Fragment slot="title">
+      Technology Services <span class="text-accent dark:text-white">That Serve Humanity</span>
+    </Fragment>
+
+    <Fragment slot="subtitle">
+      <span class="hidden sm:inline">
+        <span class="font-semibold">Dax Forge</span> provides managed AI companions, consulting, and development services.
+      </span>
+      <span class="block mb-1 sm:hidden font-bold">Dax Forge</span>
+      Every paid service funds free access for those who cannot afford it.
+    </Fragment>
+  </Hero>
+
+  <Features
+    id="services"
+    tagline="Our Services"
+    title="What We Offer"
+    subtitle="Professional technology solutions designed with humanity at the center"
+    items={[
+      {
+        title: 'Managed Skippy Hosting',
+        description:
+          'Personal AI companions that understand your context, learn from your patterns, and grow with you. Fully managed, secure, and private.',
+        icon: 'tabler:brain',
+      },
+      {
+        title: 'Consulting and Development',
+        description:
+          'Custom AI solutions, knowledge systems, and integration services. From discovery to deployment, we build what matters.',
+        icon: 'tabler:tools',
+      },
+      {
+        title: 'Maddie - Companion for Seniors',
+        description:
+          'An AI voice companion designed for seniors. 38 percent of revenue goes directly to food banks. Technology with heart.',
+        icon: 'tabler:heart',
+      },
+      {
+        title: 'Social Enterprise Model',
+        description:
+          'Every paid service funds free access for someone who cannot afford it. Technology should serve everyone.',
+        icon: 'tabler:users-group',
+      },
+      {
+        title: 'Knowledge Systems',
+        description:
+          'We build the infrastructure that helps you think better. Rumination chambers, distributed search, sovereign indexing.',
+        icon: 'tabler:database',
+      },
+      {
+        title: 'Professional Support',
+        description:
+          'Dedicated technical support, training, and guidance from a team that cares about your success.',
+        icon: 'tabler:headset',
+      },
+    ]}
+  />
+
+  <Steps
+    title="How We Work"
+    items={[
+      {
+        title: 'Discovery',
+        description: 'We listen to understand your needs, constraints, and vision for the future.',
+        icon: 'tabler:search',
+      },
+      {
+        title: 'Design',
+        description: 'We design solutions that are simple, elegant, and aligned with your values.',
+        icon: 'tabler:pencil',
+      },
+      {
+        title: 'Build',
+        description: 'We build with care, testing thoroughly and keeping your data sovereign.',
+        icon: 'tabler:code',
+      },
+      {
+        title: 'Support',
+        description: 'We support you through launch and beyond, continuously improving and adapting.',
+        icon: 'tabler:shield-check',
+      },
+    ]}
+  />
+
+  <FAQs
+    title="Frequently Asked Questions"
+    subtitle="Find answers to common questions about our services, pricing, and support."
+    items={[
+      {
+        title: 'What makes Dax Forge different?',
+        description:
+          'We operate as a social enterprise. Every paid service directly funds free access for someone who cannot afford it. Technology should serve humanity, not exploit it.',
+      },
+      {
+        title: 'Is my data private?',
+        description:
+          'Yes. Your data stays on your infrastructure or on our managed servers, encrypted and private. No third-party access, no marketing, no selling. Ever.',
+      },
+      {
+        title: 'How does pricing work?',
+        description:
+          'We offer transparent, value-based pricing. You only pay for what you use. A percentage of every dollar funds free access for those in need.',
+      },
+      {
+        title: 'Can you help with custom solutions?',
+        description:
+          'Absolutely. We work with teams of any size, from startups to established organizations. Let us talk about what you need.',
+      },
+      {
+        title: 'What about support and training?',
+        description:
+          'We provide dedicated support, documentation, and training tailored to your team. You are not just getting a product - you are getting a partner.',
+      },
+      {
+        title: 'How do you measure success?',
+        description:
+          'We measure success by your success. Clear outcomes, regular check-ins, and genuine partnership toward your goals.',
+      },
+    ]}
+  />
+
+  <CallToAction
+    actions={[
+      {
+        variant: 'primary',
+        text: 'Start a Conversation',
+        href: '/contact',
+      },
+    ]}
+  >
+    <Fragment slot="title">Ready to Transform Your Approach?</Fragment>
+    <Fragment slot="subtitle">
+      Let us discuss how Dax Forge can help you build technology that serves your mission.
+    </Fragment>
+  </CallToAction>
+</Layout>
